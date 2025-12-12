@@ -1,0 +1,2 @@
+sample_name,sample_run,sample_path,image_path,image_param,cytaimage_param,cytaimage_path,slide_param,slide_value,align_param,align_value,probe_param,probe_value,area_param,area_value
+V1_Mouse_Brain_Sagittal_Anterior_Section_1,run01,/mnt/SSD01/training/routines/snakemake/sample_data/test_spaceranger/stxMouseBrain/fastqs,/mnt/SSD01/training/routines/snakemake/sample_data/test_spaceranger/stxMouseBrain/V1_Mouse_Brain_Sagittal_Anterior_image.tif,--image=, , ,--slide=,V19L29-035, , , , ,--area=,B1
